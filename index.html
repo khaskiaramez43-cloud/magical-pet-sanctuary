@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magical Pet Sanctuary</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🐾 Magical Pet Sanctuary ✨</h1>
+    <p>Take care of your magical friends!</p>
+
+    <button id="adoptBtn">➕ Adopt New Pet</button>
+  </header>
+
+
+  <!-- Add Pet Form -->
+  <section id="formSection" class="hidden">
+
+    <form id="petForm">
+
+      <h2>✨ Adopt New Pet</h2>
+
+      <input
+        type="text"
+        id="petName"
+        placeholder="Pet Name"
+        required
+      >
+
+
+      <select id="petType" required>
+
+        <option value="">Choose Pet Type</option>
+
+        <option value="Dragon 🐉">Dragon 🐉</option>
+        <option value="Unicorn 🦄">Unicorn 🦄</option>
+        <option value="Phoenix 🔥">Phoenix 🔥</option>
+        <option value="Fairy 🧚">Fairy 🧚</option>
+        <option value="Griffin 🦅">Griffin 🦅</option>
+
+      </select>
+
+
+      <input
+        type="text"
+        id="petColor"
+        placeholder="Color"
+        required
+      >
+
+
+      <textarea
+        id="petDescription"
+        placeholder="Description"
+        required
+      ></textarea>
+
+
+      <button type="submit">
+        🐾 Adopt Pet
+      </button>
+
+    </form>
+
+  </section>
+
+
+  <!-- Pets will appear here -->
+  <main>
+
+    <h2>Our Magical Pets</h2>
+
+    <div id="petsContainer" class="pets-grid">
+
+    </div>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

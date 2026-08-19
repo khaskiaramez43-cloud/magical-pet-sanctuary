@@ -1,0 +1,197 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #ffe5ec,
+    #e0c3fc,
+    #c8f7ff
+  );
+
+  min-height: 100vh;
+}
+
+
+/* Header */
+
+header {
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  color: #6c3fc5;
+}
+
+header p {
+  color: #555;
+}
+
+
+/* Buttons */
+
+button {
+  border: none;
+  padding: 10px 18px;
+
+  border-radius: 10px;
+
+  background-color: #8b5cf6;
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+
+  background-color: #7043d6;
+}
+
+
+/* Form */
+
+#formSection {
+  display: flex;
+
+  justify-content: center;
+
+  margin-bottom: 30px;
+}
+
+#petForm {
+  background-color: white;
+
+  padding: 25px;
+
+  width: 350px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+#petForm h2 {
+  text-align: center;
+
+  color: #8b5cf6;
+}
+
+#petForm input,
+#petForm select,
+#petForm textarea {
+
+  width: 100%;
+
+  padding: 10px;
+
+  margin-bottom: 12px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 8px;
+}
+
+#petForm textarea {
+  resize: vertical;
+
+  min-height: 80px;
+}
+
+
+/* Hide form */
+
+.hidden {
+  display: none !important;
+}
+
+
+/* Main */
+
+main {
+  padding: 30px;
+}
+
+main h2 {
+  text-align: center;
+
+  color: #6c3fc5;
+}
+
+
+/* Pets Grid */
+
+.pets-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 20px;
+
+  max-width: 1100px;
+
+  margin: auto;
+}
+
+
+/* Pet Card */
+
+.pet-card {
+
+  background-color: white;
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.12);
+
+  transition: 0.3s;
+}
+
+.pet-card:hover {
+
+  transform: translateY(-7px);
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.pet-card h3 {
+  color: #7c3aed;
+}
+
+.pet-type {
+  font-size: 20px;
+
+  font-weight: bold;
+}
+
+
+/* Release Button */
+
+.release-btn {
+
+  background-color: #ff6b81;
+
+  margin-top: 10px;
+}
+
+.release-btn:hover {
+
+  background-color: #e84a62;
+}
